@@ -1,0 +1,4 @@
+sqlalchemy==2.0.38
+psycopg2-binary==2.9.9
+alembic==1.15.1
+faker==37.0.0
